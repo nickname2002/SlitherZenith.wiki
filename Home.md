@@ -1,4 +1,4 @@
-# MonoZenith Wiki
+# SlitherZenith Wiki
 
 <img src="https://github.com/nickname2002/SlitherZenith/blob/main/assets/sprites/slitherzenith_banner.png" width="600" />
 
