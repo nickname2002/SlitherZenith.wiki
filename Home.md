@@ -43,6 +43,6 @@ You can set up SlitherZenith for your project in two ways:
 
 ## Usage
 To learn how SlitherZenith works, check out the following pages:
-1. TODO: [Initializing, updating & drawing](https://github.com/nickname2002/MonoZenith/wiki/Initializing,-updating-&-drawing)
+1. TODO: [Initializing, updating & drawing](https://github.com/nickname2002/SlitherZenith/wiki/Initializing,-updating-&-drawing#initializing--using-ui-components)
 2. TODO: [Supporting gameplay components](https://github.com/nickname2002/MonoZenith/wiki/Supporting-gameplay-components)
 
