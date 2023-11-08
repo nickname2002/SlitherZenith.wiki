@@ -11,11 +11,11 @@ The collider system in our game template allows you to handle collisions between
 We've integrated the collider system into our game using the SlitherZenith game engine. Here's a brief overview of how to use the collider system in our template:
 
 ```python
-from Components.GameObject.Collision.Collider import Collider
-from Components.GameObject.GameObject import GameObject
 from slitherzenith import *
 from Components.Support.settings import *
 from Components.Timer.timermanager import *
+from Components.GameObject.Collision.Collider import Collider
+from Components.GameObject.GameObject import GameObject
 
 # Initialize game-object 1
 g1 = GameObject(100, 100, 50, 50)
