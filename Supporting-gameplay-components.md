@@ -1,5 +1,53 @@
 ## Page contents
-1. [Timer System](#timer-system)
+1. [Collider System](#collider-system)
+2. [Timer System](#timer-system)
+
+## Collider System
+
+The collider system in our game template allows you to handle collisions between game objects efficiently. This is essential for implementing game mechanics such as player-environment interactions, enemy detection, and more.
+
+### Implementation
+
+We've integrated the collider system into our game using the SlitherZenith game engine. Here's a brief overview of how to use the collider system in our template:
+
+```python
+from Components.GameObject.Collision.Collider import Collider
+from Components.GameObject.GameObject import GameObject
+from slitherzenith import *
+from Components.Support.settings import *
+from Components.Timer.timermanager import *
+
+# Initialize game-object 1
+g1 = GameObject(100, 100, 50, 50)
+c1 = Collider(g1)
+
+# Initialize game-object 2
+g2 = GameObject(200, 100, 50, 50)
+c2 = Collider(g2)
+
+def setup() -> None:
+    pass
+
+def update() -> None:
+    # Update collider positions
+    c1.update()
+    c2.update()
+
+    # Check for collision
+    if c1.collides_with(c2):
+        return
+
+    # Move game-object 2
+    g2.x -= 50 * delta_time
+
+def draw() -> None:
+    rect((255, 0, 0), g1.x, g1.y, g1.width, g1.height)
+    rect((0, 255, 0), g2.x, g2.y, g2.width, g2.height)
+```
+
+In this code, we first initialize two game objects (g1 and g2) and create colliders (c1 and c2) for them. The update function is responsible for updating the collider positions and checking for collisions. If a collision is detected using the collides_with method, you can handle it accordingly in your game logic.
+
+Feel free to incorporate this collider system into your game template to manage collisions between game objects and create interactive and dynamic game experiences.
 
 ## Timer System
 
