@@ -1,11 +1,11 @@
 ## Page contents
-1.[Timer System](#timer-system)
+1. [Timer System](#timer-system)
 
-# Timer System
+## Timer System
 
 The timer system in our game template allows you to schedule and manage timers, which can be useful for implementing time-based game mechanics, animations, or other time-sensitive events.
 
-## Implementation
+### Implementation
 
 We've integrated the timer system into our game using the SlitherZenith game engine. Here's a brief overview of how to use the timer system in our template:
 
