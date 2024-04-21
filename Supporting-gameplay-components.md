@@ -12,10 +12,10 @@ We've integrated the collider system into our game using the SlitherZenith game 
 
 ```python
 from slitherzenith import *
-from Components.Support.settings import *
-from Components.Timer.timermanager import *
-from Components.GameObject.Collision.Collider import Collider
-from Components.GameObject.GameObject import GameObject
+from components.support.settings import *
+from components.timer.timer_manager import *
+from components.gameObject.collision.Collider import Collider
+from components.gameObject.gameObject import GameObject
 
 # Initialize game-object 1
 g1 = GameObject(100, 100, 50, 50)
@@ -59,8 +59,8 @@ We've integrated the timer system into our game using the SlitherZenith game eng
 
 ```python
 from slitherzenith import *
-from Components.Support.settings import *
-from Components.Timer.timermanager import *
+from components.support.settings import *
+from components.timer.timer_manager import *
 
 def setup() -> None:
     # Add a timer named "test" with a duration of 1.0 second
