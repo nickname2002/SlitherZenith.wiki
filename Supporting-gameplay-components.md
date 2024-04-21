@@ -65,6 +65,7 @@ from components.timer.timer_manager import *
 def setup() -> None:
     # Add a timer named "test" with a duration of 1.0 second
     add_timer("test", 1.0)
+
     # Start the "test" timer
     get_timer("test").start()
 
