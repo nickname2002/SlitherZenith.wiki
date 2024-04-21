@@ -1,6 +1,6 @@
 # SlitherZenith Wiki
 
-<img src="https://github.com/nickname2002/SlitherZenith/blob/main/assets/sprites/slitherzenith_banner.png" width="600" />
+<img src="https://github.com/nickname2002/SlitherZenith/blob/main/assets/sprites/slitherzenith_banner.png" width="600" alt="SlitherZenith logo" />
 
 ## Page contents
 1. [What is SlitherZenith?](#what-is-slitherzenith)
@@ -13,7 +13,7 @@ The project is currently in development, and is not yet ready for use in product
 
 ## Files & folders
 - `assets` - This folder contains all the assets used in the game.
-- `Components` - This folder contains all the helper components with the goal to support a developer in creating their SlitherZenith game. 
+- `components` - This folder contains all the helper components with the goal to support a developer in creating their SlitherZenith game. 
 - `main.py` - This file contains all the backend logic for PyGame.
 - `slitherzenith.py` - This file contains the SlitherZenith helper functions.
 - `game.py` - This file contains all the main gameplay logic.
@@ -28,11 +28,11 @@ SlitherZenith
 │   └───sprites
 │       ├───backdrops
 │       └───symbols
-├───Components
-│   ├───GameObject
-│   │   ├───Collision
-│   ├───Support
-│   └───UI
+├───components
+│   ├───gameObject
+│   │   ├───collision
+│   ├───support
+│   └───user_interface
 ````
 
 ## Setup
