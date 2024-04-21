@@ -61,7 +61,7 @@ Initialize UI components in the `Init` method. Update and draw them in the `Upda
 
 ```python
 from slitherzenith import *
-from Components.UI.button import Button
+from components.user_interface.button import Button
 
 button = Button((get_screen_width() / 2, get_screen_height() / 2),
                 100,
